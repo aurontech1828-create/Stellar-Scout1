@@ -1,0 +1,17 @@
+# Astronomy data
+astroquery
+astropy
+lightkurve
+
+# Deep learning
+tensorflow
+keras
+
+# Data visualization
+plotly
+matplotlib
+
+# File handling
+h5py
+gunicorn
+aiohttp
